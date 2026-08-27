@@ -29,6 +29,6 @@ The presence of a ConfigFS function directory does not guarantee that the Androi
 
 GadgetLab uses [libsu](https://github.com/topjohnwu/libsu) by John Wu for root shell and root-service integration.
 
-The idea of GadgetLab was inspired by [USB Gadget Tool](https://github.com/tejado/android-usb-gadget/)by Google.
+The idea of GadgetLab was inspired by [USB Gadget Tool](https://github.com/tejado/android-usb-gadget/).
 
 The initial implementation of Mass USB Storage was inspired by this article - https://doc-en.rvspace.org/VisionFive2/DG_USB/JH7110_SDK/gadget_as_mass_storage.html
